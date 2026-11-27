@@ -6,3 +6,6 @@
 *.pcapng
 *.log
 __pycache__/
+profile.bin
+*.clixml
+*.dpapi
