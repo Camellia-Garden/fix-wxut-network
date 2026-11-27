@@ -101,7 +101,14 @@
     "hotspotDirectMicrosoftRedirect": 302,
     "hotspotDirectCampusPortal": "Connect timeout",
     "hotspotExplicitProxyCampusPortal": 502,
-    "campusPortalRendered": "Not yet verified",
+    "campusRedirect": {
+      "status": "Normal redirection confirmed by user after the fix",
+      "reportedDate": "2026-11-28",
+      "source": "User message in this conversation",
+      "userStatement": "我直接打开就正常跳转了",
+      "agentDirectObservation": false
+    },
+    "campusPortalRendered": "Normal redirection reported by user; page contents not independently inspected",
     "accountAuthentication": "Not tested; credentials not requested"
   },
   "notes": [
