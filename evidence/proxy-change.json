@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "sessionStarted": "2026-11-27",
+  "timeZone": "Asia/Shanghai",
+  "userReportedBrowserError": "HTTP ERROR 502 on www.msftconnecttest.com/redirect",
+  "networkDuringAgentTests": "Phone hotspot (per user); campus verification pending",
+  "clashVersion": "2.5.2",
+  "before": {
+    "verge": {
+      "enable_tun_mode": false,
+      "enable_system_proxy": true,
+      "enable_proxy_guard": false,
+      "use_default_bypass": true,
+      "system_proxy_bypass": null,
+      "proxy_auto_config": false
+    },
+    "windows": {
+      "ProxyEnable": 1,
+      "ProxyServer": "127.0.0.1:7897",
+      "ProxyOverride": "localhost;127.*;192.168.*;10.*;172.16.*;172.17.*;172.18.*;172.19.*;172.20.*;172.21.*;172.22.*;172.23.*;172.24.*;172.25.*;172.26.*;172.27.*;172.28.*;172.29.*;172.30.*;172.31.*;<local>"
+    }
+  },
+  "addedHosts": [
+    "net.wxut.edu.cn",
+    "loginsuccessful.wxit.edu.cn",
+    "www.msftconnecttest.com",
+    "ipv6.msftconnecttest.com",
+    "www.msftncsi.com",
+    "dns.msftncsi.com"
+  ],
+  "after": {
+    "verge": {
+      "enable_tun_mode": false,
+      "enable_system_proxy": true,
+      "enable_proxy_guard": false,
+      "use_default_bypass": false,
+      "system_proxy_bypass": "localhost;127.*;192.168.*;10.*;172.16.*;172.17.*;172.18.*;172.19.*;172.20.*;172.21.*;172.22.*;172.23.*;172.24.*;172.25.*;172.26.*;172.27.*;172.28.*;172.29.*;172.30.*;172.31.*;<local>;net.wxut.edu.cn;loginsuccessful.wxit.edu.cn;www.msftconnecttest.com;ipv6.msftconnecttest.com;www.msftncsi.com;dns.msftncsi.com",
+      "proxy_auto_config": false
+    },
+    "windows": {
+      "ProxyEnable": 1,
+      "ProxyServer": "127.0.0.1:7897",
+      "ProxyOverride": "localhost;127.*;192.168.*;10.*;172.16.*;172.17.*;172.18.*;172.19.*;172.20.*;172.21.*;172.22.*;172.23.*;172.24.*;172.25.*;172.26.*;172.27.*;172.28.*;172.29.*;172.30.*;172.31.*;<local>;net.wxut.edu.cn;loginsuccessful.wxit.edu.cn;www.msftconnecttest.com;ipv6.msftconnecttest.com;www.msftncsi.com;dns.msftncsi.com"
+    },
+    "changedVergeKeys": [
+      "use_default_bypass",
+      "system_proxy_bypass",
+      "pac_file_content"
+    ]
+  },
+  "verification": {
+    "nativeApplicationSave": true,
+    "persistedVergeAndWindowsBypassAgree": true,
+    "windowsPowerShellProxyRoutes": [
+      {
+        "host": "net.wxut.edu.cn",
+        "usesProxy": false
+      },
+      {
+        "host": "loginsuccessful.wxit.edu.cn",
+        "usesProxy": false
+      },
+      {
+        "host": "www.msftconnecttest.com",
+        "usesProxy": false
+      },
+      {
+        "host": "ipv6.msftconnecttest.com",
+        "usesProxy": false
+      },
+      {
+        "host": "www.msftncsi.com",
+        "usesProxy": false
+      },
+      {
+        "host": "dns.msftncsi.com",
+        "usesProxy": false
+      },
+      {
+        "host": "localhost",
+        "usesProxy": false
+      },
+      {
+        "host": "192.168.1.1",
+        "usesProxy": false
+      },
+      {
+        "host": "10.0.0.1",
+        "usesProxy": false
+      },
+      {
+        "host": "172.31.0.1",
+        "usesProxy": false
+      },
+      {
+        "host": "www.github.com",
+        "usesProxy": true
+      }
+    ],
+    "allOriginalBypassEntriesPreserved": true,
+    "hotspotDirectMicrosoftRedirect": 302,
+    "hotspotDirectCampusPortal": "Connect timeout",
+    "hotspotExplicitProxyCampusPortal": 502,
+    "campusPortalRendered": "Not yet verified",
+    "accountAuthentication": "Not tested; credentials not requested"
+  },
+  "notes": [
+    "Clash 2.5.2 requires use_default_bypass=false to edit the custom list; the complete previous default list was copied and preserved.",
+    "The native save also substituted current loopback host/port into pac_file_content. PAC mode stayed false, so that stored template is inactive.",
+    "PowerShell 7 inherits HTTP_PROXY variables and its .NET default proxy is not an authoritative Windows browser route check. Actual route checks used Windows PowerShell 5.1."
+  ]
+}

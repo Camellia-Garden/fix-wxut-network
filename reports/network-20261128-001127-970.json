@@ -1,0 +1,99 @@
+{
+    "SchemaVersion":  1,
+    "RecordedAt":  "2026-11-28T00:11:27.9708503+08:00",
+    "NetworkContext":  "Hotspot",
+    "SystemProxyEnabled":  true,
+    "Routes":  [
+                   {
+                       "Host":  "net.wxut.edu.cn",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "loginsuccessful.wxit.edu.cn",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "www.msftconnecttest.com",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "ipv6.msftconnecttest.com",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "www.msftncsi.com",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "dns.msftncsi.com",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "localhost",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "192.168.1.1",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "10.0.0.1",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "172.31.0.1",
+                       "UsesProxy":  false
+                   },
+                   {
+                       "Host":  "www.github.com",
+                       "UsesProxy":  true
+                   }
+               ],
+    "Dns":  [
+                {
+                    "Host":  "net.wxut.edu.cn",
+                    "ARecordFound":  true
+                },
+                {
+                    "Host":  "www.msftconnecttest.com",
+                    "ARecordFound":  true
+                }
+            ],
+    "HttpProbes":  [
+                       {
+                           "Host":  "www.msftconnecttest.com",
+                           "Mode":  "Direct",
+                           "HttpStatus":  302,
+                           "Failure":  null,
+                           "RedirectHost":  "go.microsoft.com",
+                           "ElapsedMilliseconds":  230
+                       },
+                       {
+                           "Host":  "www.msftconnecttest.com",
+                           "Mode":  "WindowsSystemProxy",
+                           "HttpStatus":  302,
+                           "Failure":  null,
+                           "RedirectHost":  "go.microsoft.com",
+                           "ElapsedMilliseconds":  58
+                       },
+                       {
+                           "Host":  "net.wxut.edu.cn",
+                           "Mode":  "Direct",
+                           "HttpStatus":  null,
+                           "Failure":  "Timeout",
+                           "RedirectHost":  null,
+                           "ElapsedMilliseconds":  5083
+                       },
+                       {
+                           "Host":  "net.wxut.edu.cn",
+                           "Mode":  "WindowsSystemProxy",
+                           "HttpStatus":  null,
+                           "Failure":  "Timeout",
+                           "RedirectHost":  null,
+                           "ElapsedMilliseconds":  5016
+                       }
+                   ],
+    "CampusPortalRendering":  "Not tested: HTTP status does not prove that the login UI rendered.",
+    "AccountAuthentication":  "Not tested; no credentials collected.",
+    "Privacy":  "No SSID, MAC, client IP, DNS server IP, cookies, response bodies, URL query values, subscription data, or credentials recorded."
+}

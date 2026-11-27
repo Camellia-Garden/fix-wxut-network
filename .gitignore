@@ -1,0 +1,8 @@
+.local/
+.env
+.env.*
+*.har
+*.pcap
+*.pcapng
+*.log
+__pycache__/
