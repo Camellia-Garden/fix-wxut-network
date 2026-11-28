@@ -1,0 +1,39 @@
+{
+  "SchemaVersion": 1,
+  "IncidentDate": "2026-11-28",
+  "Timezone": "Asia/Shanghai",
+  "UserReportedTrigger": "Opening a new browser window; then no response, black desktop, eventual recovery.",
+  "Evidence": {
+    "NvidiaEvent14": {
+      "Count": 7981,
+      "First": "2026-11-28T12:54:39+08:00",
+      "Last": "2026-11-28T12:55:58+08:00",
+      "Meaning": "NVIDIA driver error burst; event 14 alone does not establish root cause."
+    },
+    "NvidiaEvent153": [
+      { "At": "2026-11-28T12:53:09+08:00", "Text": "Resetting TDR occurred" },
+      { "At": "2026-11-28T12:56:01+08:00", "Text": "Reset TDR occurred" },
+      { "At": "2026-11-28T12:56:01+08:00", "Text": "Restarting TDR occurred" }
+    ],
+    "ExplorerHang": { "At": "2026-11-28T12:56:02+08:00", "Provider": "Application Hang", "EventId": 1002 },
+    "LastBoot": "2026-11-24T14:20:10+08:00",
+    "NvidiaGpu": "GeForce RTX 4050 Laptop GPU",
+    "NvidiaDriver": "555.97",
+    "NvidiaDriverDate": "2024-05-29",
+    "PostRecoveryGpuSnapshot": { "TemperatureC": 38, "UtilizationPercent": 0, "UsedVRAMMiB": 1579, "TotalVRAMMiB": 6141 },
+    "MemorySnapshots": { "TotalVisibleMiB": 15659, "InitiallyAvailableMiBApprox": 818, "LaterAvailableMiB": 1987, "Meaning": "Post-incident snapshots only; do not establish memory use at the time of failure." },
+    "BackgroundPrograms": "Browser and several desktop apps; ComfyUI Python process present. Presence does not prove responsibility.",
+    "NewNvidiaEventsAfterRecovery": { "Count": 0, "CheckedAt": "2026-11-28T13:06:35+08:00" },
+    "OtherChecks": { "Since": "2026-11-28T12:45:00+08:00", "WHEAEventsFound": 0, "DiskProviderEventsFound": 0, "ResourceExhaustionDetectorEventsFound": 0, "SystemErrorReportingEventsFound": 0 },
+    "WERSummary": "Kernel_117 and Kernel_141 report directory names observed; contents inaccessible to current process. Directory modification timestamps are not crash times."
+  },
+  "Assessment": {
+    "Confirmed": "NVIDIA TDR reset/recovery events and desktop shell hang occurred near the reported black screen; system did not reboot during this incident.",
+    "LeadingHypothesis": "Graphics subsystem timeout with desktop disruption. Browser graphics acceleration is a possible trigger, not a proven root cause.",
+    "Unresolved": "Cannot distinguish driver defect, hybrid/virtual display interaction, workload/resource pressure or hardware cause from available events. No dump analysis performed.",
+    "CampusToolRelationship": "No evidence found linking campus authentication logic to the graphics timeout; temporal proximity alone is not causation."
+  },
+  "ActionsTaken": "Read-only inspection of event summaries, process resource metrics, GPU telemetry and driver metadata. No processes stopped; no reboot, driver installation, browser settings or TDR registry changes.",
+  "SuggestedNextSteps": "Save work; close unused heavy applications normally; consider disabling browser graphics acceleration as a controlled comparison; review official laptop graphics drivers before an update. None executed automatically.",
+  "Privacy": "Sanitized summary only. No raw event logs, memory dumps, usernames, machine identifiers, network addresses, browser history, command lines or credentials included."
+}
